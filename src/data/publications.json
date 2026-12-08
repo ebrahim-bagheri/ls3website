@@ -9690,6 +9690,38 @@
       "needsReview": false,
       "openalexId": "",
       "citedBy": null
+    },
+    {
+      "id": "ECIR2027-1",
+      "title": "A Comparative Reproducibility Study of Jev and Leading Reranking Models",
+      "authors": [
+        "Ebrahimi, Sajad",
+        "Mirrokni, Alireza",
+        "Arabzadeh, Negar",
+        "Bagheri, Ebrahim"
+      ],
+      "venue": "The 49th European Conference on Information Retrieval (ECIR 2027)",
+      "venueShort": "ECIR 2027",
+      "year": 2027,
+      "type": "conference",
+      "themes": [
+        "neural-ranking"
+      ],
+      "award": "",
+      "abstract": "Large Language Models achieve state-of-the-art effectiveness in zero-shot document reranking, but their reliance on autoregressive text generation makes them prohibitively slow and expensive for production search environments. Non-generative decision models, which return calibrated probabilities over fixed answer spaces without generating text, offer a promising alternative. In this large-scale reproducibility study, we benchmark Jev, a novel decision model, against established neural rerankers and generative LLMs across 14 diverse datasets spanning web passage search (TREC DL), domain-specific retrieval (BEIR), and reasoning-intensive retrieval (BRIGHT). We reproduce established relevance evaluation paradigms (pointwise binary, pointwise graded, and list-based selection) and map them to Jev's typed primitives. We find that Jev's pointwise graded mode (Score) achieves effectiveness comparable to GPT-4o-mini while delivering a 70$\\times$ speedup and an 80\\% cost reduction. Conversely, we demonstrate that list-based selection (Choice) fails catastrophically on datasets with long-tail passage distributions for both Jev and generative models, exposing fundamental vulnerabilities in listwise paradigms over long contexts. We release all code, prompts, and run files to support future reproducibility at https://anonymous.4open.science/r/JevRerank-63C5/.",
+      "links": {
+        "pdf": "/uploads/ECIR27_paper.pdf",
+        "arxiv": "",
+        "doi": "",
+        "code": "",
+        "data": "",
+        "video": ""
+      },
+      "bibtex": "",
+      "featured": false,
+      "needsReview": false,
+      "openalexId": "",
+      "citedBy": null
     }
   ]
 }
